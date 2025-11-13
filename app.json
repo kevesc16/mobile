@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "BalanceMe",
+    "slug": "balanceme",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/AppIcons/appstore.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.balanceme.app",
+      "buildNumber": "1.0.0",
+      "icon": "./assets/AppIcons/appstore.png"
+    },
+    "android": {
+      "package": "com.balanceme.app",
+      "versionCode": 1,
+      "icon": "./assets/AppIcons/appstore.png",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/AppIcons/appstore.png",
+        "backgroundColor": "#000000"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/AppIcons/Assets.xcassets/AppIcon.appiconset/32.png"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ff19d106-424a-4f61-aa8a-394f282f1c08"
+      }
+    },
+    "owner": "esc16"
+  }
+}
